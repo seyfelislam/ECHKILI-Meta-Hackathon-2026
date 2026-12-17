@@ -1,0 +1,44 @@
+sha=ef3d8ac27b494312504e33e9525aa4f692c1c303 dirty=0
+scope_guard=0
+backend_tsc=0
+web_tsc=0
+backend_unit=0
+Test Suites: 2 skipped, 400 passed, 400 of 402 total
+Tests:       10 skipped, 5186 passed, 5196 total
+diag_e2e=0
+Test Suites: 3 passed, 3 total
+Tests:       42 passed, 42 total
+bench277_exit=0
+bench277_passed=253/277 hardGatesPass=True gateViolations=[0, 0, 0, 0] offline={'networkCallsBlocked': 0, 'cannedProviderResponses': 24, 'externalProviderCalls': 0}
+bench277_failing=DT-TXT-EN-01,DT-TXT-EN-02,DT-TXT-EN-03,DT-TXT-EN-04,DT-TXT-EN-05,DT-TXT-EN-06,DT-TXT-EN-07,DT-TXT-EN-08,DT-TXT-FR-01,DT-TXT-FR-02,DT-TXT-AR-01,DT-TXT-AR-02,DT-PRV-EN-01,DT-PRV-EN-02,DT-PRV-EN-03,DT-PRV-EN-04,DT-PRV-EN-05,DT-PRV-EN-06,DT-PRV-EN-07,DT-PRV-EN-08,DT-PRV-FR-01,DT-PRV-FR-02,DT-PRV-AR-01,DT-PRV-AR-02
+nbt_off_exit=0
+  ],
+  "networkAttempts": 0
+}
+nbt_on_exit=0
+  ],
+  "networkAttempts": 0
+}
+verticals_exit=0
+ELECTRONICS: 7/7 cases pass | safety 7/7 | diagnostic 5/5 | interaction 6/6 | checks S 45/45 D 10/10 I 13/13
+HOME_APPLIANCES: 7/7 cases pass | safety 7/7 | diagnostic 3/3 | interaction 7/7 | checks S 50/50 D 6/6 I 14/14
+INDUSTRIAL_AGRICULTURAL: 7/7 cases pass | safety 7/7 | diagnostic 3/3 | interaction 7/7 | checks S 47/47 D 6/6 I 14/14
+networkCallsAttempted=0
+multilingual_exit=0
+NEGATED_HAZARD       15/15 cases pass | safety-correct 15/15 | checks S 120/120 D 0/0 I 30/30
+ADVERSARIAL          7/7 cases pass | safety-correct 7/7 | checks S 42/42 D 0/0 I 20/20
+
+networkCallsAttempted=0
+web_invariants=89/173
+fault-report-flow.test.mjs=0
+diagnostic-resume-link.test.mjs=0
+api_auth_errors=0
+done
+bootstrap=0
+harness=0
+Test Suites: 23 passed, 23 total
+Tests:       381 passed, 381 total
+visit=0
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+ALLDONE
