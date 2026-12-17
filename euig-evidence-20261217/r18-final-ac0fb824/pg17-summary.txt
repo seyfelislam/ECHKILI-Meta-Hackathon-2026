@@ -1,0 +1,8 @@
+sha=ac0fb824c05cc7778fb71bc7cc3ff22ffa021701
+bootstrap=0
+harness=0
+Test Suites: 23 passed, 23 total
+Tests:       381 passed, 381 total
+visit=0
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total

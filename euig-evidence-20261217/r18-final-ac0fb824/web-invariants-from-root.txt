@@ -1,0 +1,11 @@
+ROOT_FAILED lib/all-day-professional-visuals.invariants.mjs: 
+ROOT_FAILED lib/enterprise-overview.invariants.mjs: AssertionError [ERR_ASSERTION]: Old tenant responses must not overwrite a newly selected organization
+ROOT_FAILED lib/functional-workspace-mobile-release.invariants.mjs: AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+ROOT_FAILED lib/home-appliance-final-visuals.invariants.mjs:   if (!registry.includes(`canonicalId: "${item.id}"`) || !registry.includes(`path: "${item.path}"`)) throw new Error("HOME_INDEPENDENT_REGISTRY_MISSING:" + item.id);
+ROOT_FAILED lib/home-appliance-independent-visuals.invariants.mjs: 
+ROOT_FAILED lib/industrial-machinery-reference-components.invariants.mjs:   mappingErrors: [
+ROOT_FAILED lib/tractor-raster-integrity.invariants.mjs: Error: ENOENT: no such file or directory, open '/home/user/echkili-r16v/lib/tractor-raster-contract.json'
+ROOT_FAILED lib/tractors-meta-shared-wave01.invariants.mjs: AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+ROOT_FAILED lib/tractors-meta-shared-wave02.invariants.mjs: AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+ROOT_FAILED lib/tractors-reference-components.invariants.mjs: Error: ENOENT: no such file or directory, open '/home/user/echkili-r16v/docs/REFERENCE_COMPONENTS/AGRICULTURE_VISUAL_QA.json'
+root_rerun pass=4 fail=10

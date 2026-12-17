@@ -1,0 +1,15 @@
+STILL_FAILED lib/all-day-professional-visuals.invariants.mjs
+STILL_FAILED lib/consumer-electronics-final-visuals.invariants.mjs
+STILL_FAILED lib/electronics-strict-visuals.invariants.mjs
+STILL_FAILED lib/enterprise-overview.invariants.mjs
+STILL_FAILED lib/functional-workspace-mobile-release.invariants.mjs
+STILL_FAILED lib/home-appliance-final-visuals.invariants.mjs
+STILL_FAILED lib/home-appliance-independent-visuals.invariants.mjs
+STILL_FAILED lib/industrial-machinery-reference-components.invariants.mjs
+STILL_FAILED lib/machinery-independent-visuals.invariants.mjs
+STILL_FAILED lib/phone-strict-visuals.invariants.mjs
+STILL_FAILED lib/tractor-raster-integrity.invariants.mjs
+STILL_FAILED lib/tractors-meta-shared-wave01.invariants.mjs
+STILL_FAILED lib/tractors-meta-shared-wave02.invariants.mjs
+STILL_FAILED lib/tractors-reference-components.invariants.mjs
+rerun_with_assets pass=70 fail=14
