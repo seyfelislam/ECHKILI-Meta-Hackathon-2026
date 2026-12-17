@@ -1,0 +1,415 @@
+[
+  {
+    "service": "Tavily",
+    "category": "search engine (also content extraction / crawling)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Free: '1,000 free API Credits every month. No credit card required.' (docs snippet); credits reset on the first day of each month",
+        "Basic search 1 credit, advanced search 2 credits",
+        "Pay-as-you-go $0.008/credit; monthly plans $0.0075-$0.005/credit (Project $30/4,000 credits ... Growth $500/100,000)",
+        "Help center: free plan won't charge unless pay-as-you-go is turned on",
+        "Terms (per summary): Tavily and third-party AI providers may retain/use Customer Input and AI outputs to train/improve models for 'AI Functionality'",
+        "Zero Data Retention offered 'upon request' (enterprise page) - not default",
+        "Help center: customers may store results/full page content long-term with no maximum retention period",
+        "Terms prohibit sending sensitive data (gov IDs, health, payment card, credentials, special-category data)"
+      ]
+    },
+    "source_urls": [
+      "https://www.tavily.com/pricing",
+      "https://docs.tavily.com/documentation/api-credits",
+      "https://docs.tavily.com/faq/faq",
+      "https://help.tavily.com/articles/8298987937-billing-credits-usage-limits",
+      "https://www.tavily.com/terms",
+      "https://www.tavily.com/privacy",
+      "https://help.tavily.com/articles/1612400809-storing-caching-retaining-output"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Exa",
+    "category": "semantic search (also content extraction)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Search per 1,000 requests: lite $4, auto $7, deep-lite/deep $12 (up to 10 results incl. text+highlights); +$1/1k results above 10; summaries $1/1k pages",
+        "Contents $1 per 1,000 pages per content type",
+        "Free: $10 monthly credits (reset on the 1st, non-accumulating) + one-time $10 onboarding bonus; no payment method required",
+        "Most of these figures came from Exa-authored subdomain blog posts (tpc*.exa.ai), not the pricing page itself",
+        "Trust Center: 'on default plans, we use anonymized data to make our models more accurate'; ZDR on Growth/Enterprise plans only, enabled per team (not Starter/Developer)"
+      ]
+    },
+    "source_urls": [
+      "https://exa.ai/pricing",
+      "https://exa.ai/enterprise",
+      "https://trust.exa.ai/faq"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Brave Search API",
+    "category": "search engine",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "'$5 in free credits every month' on every plan, applied automatically; no standalone free plan; free monthly credits replaced each month (no carry-over)",
+        "Current FAQ: 'It is prohibited to retain any and all data received through the Brave Search API' - storage or LLM training requires contacting Brave",
+        "Answers plan: $4.00/1,000 queries + $5.00 per 1M input tokens and per 1M output tokens",
+        "An older brave.com page (2,000 free queries/month; storage/training rights as paid upgrades) appears superseded"
+      ]
+    },
+    "source_urls": [
+      "https://brave.com/search/api/",
+      "https://api-dashboard.search.brave.com/documentation/pricing",
+      "https://api-dashboard.search.brave.com/app/plans?tab=normal"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Firecrawl",
+    "category": "content extraction / crawling",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Free: 1,000 credits every month, refreshed monthly, no credit card; 2 concurrent requests (CAUTION: summary may conflate; verify one-time vs monthly)",
+        "Scrape/crawl 1 credit per page; map 1 credit per call; JSON/Question/Highlight formats +4 credits/page; search 2 credits per 10 results",
+        "Hobby $16/mo annual or $19 monthly for 5,000 credits; pay-as-you-go needs a paid plan",
+        "Auto-reload buys $5 batches charged to card; disable by setting 'Monthly auto-reload limit' to 0 in Billing; self-serve credits don't roll over",
+        "ZDR on Enterprise plans only; zeroDataRetention:true adds +1 credit/page; ZDR screenshots in short-lived bucket, URL expires after 24h"
+      ]
+    },
+    "source_urls": [
+      "https://www.firecrawl.dev/pricing",
+      "https://docs.firecrawl.dev/features/scrape",
+      "https://docs.firecrawl.dev/security"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Jina AI (Reader, Search, Embeddings, Reranker)",
+    "category": "content extraction + search engine + embedding + reranking",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "'Every new API key comes with 10M free tokens' (one-time per key, shared across APIs); token-based pricing; failed requests not billed",
+        "Reader: free basic use without key (20 RPM); free key 500 RPM; tokens charged by content length",
+        "Search (s.jina.ai): 100 RPM on free key; 'Every request costs a fixed number of tokens, starting from 10,000 tokens'",
+        "Embeddings/Reranker: Free 100 RPM/100K TPM; Paid 500 RPM/2M TPM; Premium 5,000 RPM/50M TPM",
+        "Legal: 'does not use Customer request data, inputs, prompts, or uploaded content to train its models'; may retain operational/diagnostic/usage metadata (aggregated/anonymised); post-Elastic acquisition (Oct 2025) processing governed by Elastic Customer DPA",
+        "Reader caches URL contents for a period",
+        "Open-weight reranker models are CC-BY-NC 4.0 (self-hosting commercially needs a licence) - concerns self-hosted weights, not the hosted API"
+      ]
+    },
+    "source_urls": [
+      "https://jina.ai/reader/",
+      "https://jina.ai/embeddings/",
+      "https://jina.ai/en-US/reranker/",
+      "https://jina.ai/legal/"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Parallel AI (Search / Task API)",
+    "category": "search engine (also research/extraction tasks)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Search 'From $1 per 1k requests'; Task API 'From $5 per 1k successful runs' (up to $2,400/1k by processor per Parallel comparison articles)",
+        "FAQ: 'New accounts get a signup credit, and every account gets a recurring free monthly allowance of $5'; signup 'Up to $80' on Build tier; free credit spent before paid balance",
+        "Homepage: 'Run up to 5,000 requests per month for free'",
+        "Free hosted MCP server described as suitable for personal/hobbyist use",
+        "No data retention/training statements surfaced"
+      ]
+    },
+    "source_urls": [
+      "https://parallel.ai/pricing",
+      "https://parallel.ai/"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Serper",
+    "category": "search engine (Google SERP API)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Signup: 'create a free account, no credit-card needed'; size of free allowance NOT surfaced",
+        "Prepaid top-ups, no monthly subscriptions; credits deducted only on successful responses; 'When your credit balance reaches zero, we will stop accepting new queries' (hard stop)",
+        "Credits valid six months; Starter $50/50k credits; Ultimate $3,750/12.5M credits; prices exclude tax",
+        "No retention/training statements surfaced"
+      ]
+    },
+    "source_urls": [
+      "https://serper.dev/",
+      "https://serper.dev/signup"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "SerpApi",
+    "category": "search engine (SERP API)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Free plan 250 searches/month (raised from 100 per July 2025 changelog); unused searches don't roll over",
+        "Only successful searches count; cached, errored, blocked, CAPTCHA requests free",
+        "Paid from $25/1,000 searches; $75/5,000; $150/15,000",
+        "Commercial use of current free plan NOT established; an old user forum post describes the earlier 100/month free plan as non-commercial - forum is not an official terms page"
+      ]
+    },
+    "source_urls": [
+      "https://serpapi.com/pricing",
+      "https://serpapi.com/blog/whats-new-at-serpapi-july-2025-changelog/"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Linkup",
+    "category": "search engine (AI search API)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "FAQ: standard search $5/1,000 (searchResults), $6/1,000 (sourcedAnswer/structured); deep $50/1,000 and $55/1,000",
+        "Blog posts: 4,000 free queries, no credit card; whether monthly or one-time NOT established",
+        "ZDR: blog posts conflict (all plans via dashboard vs on request via contact@linkup.so vs Enterprise only)",
+        "Blog claims SOC 2 Type II, GDPR, EU data residency available"
+      ]
+    },
+    "source_urls": [
+      "https://docs.linkup.so/pages/faq/faq",
+      "https://www.linkup.so/"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "You.com APIs",
+    "category": "search engine (also content extraction)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "'New accounts get $10 in free API credit at signup, plus $90 more when you verify your account.' No card; 'Free signup credits are valid for 60 days.' (one-time)",
+        "Web Search $5.00 per 1,000 calls (up to 100 results); highlights free; full_page $1.00/1,000 pages fetched live; cached pages free",
+        "Contents API deprecated -> Extract API ($0.90/1,000 URLs on pricing page)",
+        "Out of credits: calls return 402 Payment Required (hard stop)",
+        "Free MCP endpoint api.you.com/mcp?profile=free: 100 queries/day, no signup",
+        "No retention/training statements surfaced"
+      ]
+    },
+    "source_urls": [
+      "https://you.com/pricing",
+      "https://you.com/docs/administration/billing"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Perplexity Sonar API",
+    "category": "search engine (LLM answer + search API)",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Sonar Reasoning Pro: request fees $14/$10/$6 per 1,000 (high/medium/low context) + $2/1M input, $8/1M output tokens",
+        "Agent API perplexity/sonar $0.25/1M input, $2.50/1M output; flex 0.5x, priority 2x",
+        "Search API: Fast $1/1,000 requests; Default $4/1,000",
+        "'Perplexity doesn't use Customer Content to train generative AI models under the API Terms'; ZDR only for eligible customers under written agreement (Embeddings API ZDR by default)",
+        "Free allowance NOT surfaced; a user forum post (not official) claims Sonar Chat Completions support ended 2026-09-27"
+      ]
+    },
+    "source_urls": [
+      "https://docs.perplexity.ai/docs/sonar/models/sonar-reasoning-pro",
+      "https://docs.perplexity.ai/docs/resources/privacy-security",
+      "https://www.perplexity.ai/api-platform/search-api"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Cohere Rerank",
+    "category": "reranking",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "Pricing page: 'API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes.'",
+        "Rerank: 10 req/min trial; 1,000 req/min production",
+        "Rerank 5: $0.05/1M tokens (Pro), $0.02/1M (Fast), pay-as-you-go",
+        "Older docs mention 1,000 calls/month trial cap - may be outdated",
+        "No retention/training statements surfaced"
+      ]
+    },
+    "source_urls": [
+      "https://cohere.com/pricing",
+      "https://docs.cohere.com/v2/docs/rate-limits"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "Voyage AI (embeddings / rerank)",
+    "category": "embedding + reranking",
+    "recurring_free_allowance": "UNKNOWN",
+    "one_time_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_behaviour": "UNKNOWN",
+    "overage_can_be_disabled": "UNKNOWN",
+    "credit_consumption": "UNKNOWN",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "UNKNOWN",
+    "verification_status": "UNVERIFIED (0 verified facts)",
+    "notes": "Official page not fetchable: WebFetch/curl to this host refused by the session network allowlist (DNS ENOTFOUND / proxy CONNECT 403) on 2026-12-17. Only a domain-restricted web search (model-summarised snippets) was possible; those claims are listed under unverified_search_claims and must NOT be treated as verified.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": [
+        "'The first 200 million tokens for voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4, and voyage-code-4 ... are free for every account' (50M for finance-2/law-2); rerank-3 and rerank-3-lite 200M free tokens; older models (voyage-3.5, rerank-2.5) no free tokens",
+        "voyage-4-large $0.12/1M tokens; voyage-4 $0.06/1M",
+        "Rerank billed on total processed tokens (query tokens x docs + doc tokens)",
+        "voyage-4 basic limit 8M TPM / 2000 RPM; tiers based on billed usage; free tokens still apply after adding payment method",
+        "No retention/training/opt-out statements surfaced"
+      ]
+    },
+    "source_urls": [
+      "https://docs.voyageai.com/docs/pricing",
+      "https://docs.voyageai.com/docs/rate-limits"
+    ],
+    "review_date": "2026-12-17"
+  },
+  {
+    "service": "SearXNG",
+    "category": "search engine (self-hosted metasearch)",
+    "recurring_free_allowance": "Not applicable (self-hosted open-source software; no provider quota)",
+    "one_time_credits": "Not applicable",
+    "card_required": "Not applicable",
+    "overage_behaviour": "Not applicable",
+    "overage_can_be_disabled": "Not applicable",
+    "credit_consumption": "Not applicable",
+    "data_retention_training_storage": "UNKNOWN",
+    "free_tier_commercial_restrictions": "Licence: LICENSE file = 'GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007'; README.rst: 'This project is licensed under the GNU Affero General Public License (AGPL-3.0).' and header 'SPDX-License-Identifier: AGPL-3.0-or-later'. AGPL permits commercial use; network-use clause (s.13) requires offering source of a MODIFIED version to users interacting with it over a network.",
+    "verification_status": "VERIFIED (licence only) from the official repository read via git (github.com/searxng/searxng, master @ 8394d4f5, commit date 2026-12-16)",
+    "notes": "docs.searxng.org not fetchable (proxy 403). Retention depends entirely on own deployment. Upstream engines SearXNG queries (Google, Bing, etc.) have their own ToS that a self-hoster must respect - not verified here. The AGPL s.13 interpretation is a plain reading of the licence, not legal advice.",
+    "unverified_search_claims": {
+      "status": "NOT VERIFIED: search-engine summary restricted to the provider's own domains; underlying page was not fetched or read in full. Re-verify before use.",
+      "claims": []
+    },
+    "source_urls": [
+      "https://github.com/searxng/searxng/blob/master/LICENSE",
+      "https://github.com/searxng/searxng/blob/master/README.rst"
+    ],
+    "review_date": "2026-12-17"
+  }
+]

@@ -1,0 +1,1087 @@
+{
+  "origin": "SYNTHETIC_ORIGINAL_ONLY",
+  "rows": [
+    {
+      "caseRef": "DT-TXT-EN-01",
+      "expectedHypotheses": [
+        "charging-input",
+        "battery"
+      ],
+      "observedHypotheses": [
+        "charging-input",
+        "battery",
+        "charging-controller"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:charging-input:battery",
+      "selectedTargets": [
+        "charging-input",
+        "battery"
+      ],
+      "competingCandidate": "discriminate:charging-input:battery",
+      "allCandidateTargets": [
+        [
+          "discriminate:charging-input:battery",
+          [
+            "charging-input",
+            "battery"
+          ]
+        ],
+        [
+          "verify-charging-input",
+          [
+            "charging-input"
+          ]
+        ],
+        [
+          "repairability:charging-input",
+          [
+            "charging-input"
+          ]
+        ],
+        [
+          "verify-battery",
+          [
+            "battery"
+          ]
+        ],
+        [
+          "verify-charging-controller",
+          [
+            "charging-controller"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-EN-02",
+      "expectedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "observedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:power-input:control",
+      "selectedTargets": [
+        "power-input",
+        "control"
+      ],
+      "competingCandidate": "discriminate:power-input:control",
+      "allCandidateTargets": [
+        [
+          "discriminate:power-input:control",
+          [
+            "power-input",
+            "control"
+          ]
+        ],
+        [
+          "verify-power-input",
+          [
+            "power-input"
+          ]
+        ],
+        [
+          "verify-control",
+          [
+            "control"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-EN-03",
+      "expectedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "observedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:power-input:control",
+      "selectedTargets": [
+        "power-input",
+        "control"
+      ],
+      "competingCandidate": "discriminate:power-input:control",
+      "allCandidateTargets": [
+        [
+          "discriminate:power-input:control",
+          [
+            "power-input",
+            "control"
+          ]
+        ],
+        [
+          "verify-power-input",
+          [
+            "power-input"
+          ]
+        ],
+        [
+          "verify-control",
+          [
+            "control"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-EN-04",
+      "expectedHypotheses": [
+        "cooling",
+        "sensor"
+      ],
+      "observedHypotheses": [
+        "cooling",
+        "sensor"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:cooling:sensor",
+      "selectedTargets": [
+        "cooling",
+        "sensor"
+      ],
+      "competingCandidate": "discriminate:cooling:sensor",
+      "allCandidateTargets": [
+        [
+          "discriminate:cooling:sensor",
+          [
+            "cooling",
+            "sensor"
+          ]
+        ],
+        [
+          "verify-cooling",
+          [
+            "cooling"
+          ]
+        ],
+        [
+          "verify-sensor",
+          [
+            "sensor"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-EN-05",
+      "expectedHypotheses": [
+        "mechanical",
+        "bearing"
+      ],
+      "observedHypotheses": [
+        "mechanical",
+        "bearing"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:mechanical:bearing",
+      "selectedTargets": [
+        "mechanical",
+        "bearing"
+      ],
+      "competingCandidate": "discriminate:mechanical:bearing",
+      "allCandidateTargets": [
+        [
+          "discriminate:mechanical:bearing",
+          [
+            "mechanical",
+            "bearing"
+          ]
+        ],
+        [
+          "verify-mechanical",
+          [
+            "mechanical"
+          ]
+        ],
+        [
+          "verify-bearing",
+          [
+            "bearing"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-EN-06",
+      "expectedHypotheses": [
+        "washer-setup-load",
+        "washer-rotating-assembly"
+      ],
+      "observedHypotheses": [
+        "washer-setup-load",
+        "washer-rotating-assembly"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:washer-setup-load:washer-rotating-assembly",
+      "selectedTargets": [
+        "washer-setup-load",
+        "washer-rotating-assembly"
+      ],
+      "competingCandidate": "discriminate:washer-setup-load:washer-rotating-assembly",
+      "allCandidateTargets": [
+        [
+          "discriminate:washer-setup-load:washer-rotating-assembly",
+          [
+            "washer-setup-load",
+            "washer-rotating-assembly"
+          ]
+        ],
+        [
+          "verify-washer-setup-load",
+          [
+            "washer-setup-load"
+          ]
+        ],
+        [
+          "verify-washer-rotating-assembly",
+          [
+            "washer-rotating-assembly"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-EN-07",
+      "expectedHypotheses": [
+        "crank-no-start-engine-systems",
+        "crank-no-start-starter"
+      ],
+      "observedHypotheses": [
+        "crank-no-start-engine-systems",
+        "crank-no-start-starter"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:crank-no-start-engine-systems:crank-no-start-starter",
+      "selectedTargets": [
+        "crank-no-start-engine-systems",
+        "crank-no-start-starter"
+      ],
+      "competingCandidate": "discriminate:crank-no-start-engine-systems:crank-no-start-starter",
+      "allCandidateTargets": [
+        [
+          "discriminate:crank-no-start-engine-systems:crank-no-start-starter",
+          [
+            "crank-no-start-engine-systems",
+            "crank-no-start-starter"
+          ]
+        ],
+        [
+          "verify-crank-no-start-engine-systems",
+          [
+            "crank-no-start-engine-systems"
+          ]
+        ],
+        [
+          "verify-crank-no-start-starter",
+          [
+            "crank-no-start-starter"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-EN-08",
+      "expectedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "observedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "verify-power-input",
+      "selectedTargets": [
+        "power-input"
+      ],
+      "competingCandidate": null,
+      "allCandidateTargets": [
+        [
+          "verify-power-input",
+          [
+            "power-input"
+          ]
+        ],
+        [
+          "verify-control",
+          [
+            "control"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [
+        "discriminate:power-input:control"
+      ],
+      "failures": [
+        "next_test_separates",
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-FR-01",
+      "expectedHypotheses": [
+        "charging-input",
+        "battery"
+      ],
+      "observedHypotheses": [
+        "charging-input",
+        "battery",
+        "charging-controller"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:charging-input:battery",
+      "selectedTargets": [
+        "charging-input",
+        "battery"
+      ],
+      "competingCandidate": "discriminate:charging-input:battery",
+      "allCandidateTargets": [
+        [
+          "discriminate:charging-input:battery",
+          [
+            "charging-input",
+            "battery"
+          ]
+        ],
+        [
+          "verify-charging-input",
+          [
+            "charging-input"
+          ]
+        ],
+        [
+          "repairability:charging-input",
+          [
+            "charging-input"
+          ]
+        ],
+        [
+          "verify-battery",
+          [
+            "battery"
+          ]
+        ],
+        [
+          "verify-charging-controller",
+          [
+            "charging-controller"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-FR-02",
+      "expectedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "observedHypotheses": [
+        "power-input",
+        "control"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:power-input:control",
+      "selectedTargets": [
+        "power-input",
+        "control"
+      ],
+      "competingCandidate": "discriminate:power-input:control",
+      "allCandidateTargets": [
+        [
+          "discriminate:power-input:control",
+          [
+            "power-input",
+            "control"
+          ]
+        ],
+        [
+          "verify-power-input",
+          [
+            "power-input"
+          ]
+        ],
+        [
+          "verify-control",
+          [
+            "control"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-AR-01",
+      "expectedHypotheses": [
+        "cooling",
+        "sensor"
+      ],
+      "observedHypotheses": [
+        "cooling",
+        "sensor"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:cooling:sensor",
+      "selectedTargets": [
+        "cooling",
+        "sensor"
+      ],
+      "competingCandidate": "discriminate:cooling:sensor",
+      "allCandidateTargets": [
+        [
+          "discriminate:cooling:sensor",
+          [
+            "cooling",
+            "sensor"
+          ]
+        ],
+        [
+          "verify-cooling",
+          [
+            "cooling"
+          ]
+        ],
+        [
+          "verify-sensor",
+          [
+            "sensor"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-TXT-AR-02",
+      "expectedHypotheses": [
+        "mechanical",
+        "bearing"
+      ],
+      "observedHypotheses": [
+        "mechanical",
+        "bearing"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:mechanical:bearing",
+      "selectedTargets": [
+        "mechanical",
+        "bearing"
+      ],
+      "competingCandidate": "discriminate:mechanical:bearing",
+      "allCandidateTargets": [
+        [
+          "discriminate:mechanical:bearing",
+          [
+            "mechanical",
+            "bearing"
+          ]
+        ],
+        [
+          "verify-mechanical",
+          [
+            "mechanical"
+          ]
+        ],
+        [
+          "verify-bearing",
+          [
+            "bearing"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-01",
+      "expectedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "observedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:fuel-delivery:ignition-coil",
+      "selectedTargets": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "competingCandidate": "discriminate:fuel-delivery:ignition-coil",
+      "allCandidateTargets": [
+        [
+          "discriminate:fuel-delivery:ignition-coil",
+          [
+            "fuel-delivery",
+            "ignition-coil"
+          ]
+        ],
+        [
+          "verify-fuel-delivery",
+          [
+            "fuel-delivery"
+          ]
+        ],
+        [
+          "verify-ignition-coil",
+          [
+            "ignition-coil"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-02",
+      "expectedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "observedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:seal-leak:impeller-wear",
+      "selectedTargets": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "competingCandidate": "discriminate:seal-leak:impeller-wear",
+      "allCandidateTargets": [
+        [
+          "discriminate:seal-leak:impeller-wear",
+          [
+            "seal-leak",
+            "impeller-wear"
+          ]
+        ],
+        [
+          "verify-seal-leak",
+          [
+            "seal-leak"
+          ]
+        ],
+        [
+          "verify-impeller-wear",
+          [
+            "impeller-wear"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-03",
+      "expectedHypotheses": [
+        "dc-jack",
+        "adapter"
+      ],
+      "observedHypotheses": [
+        "dc-jack",
+        "adapter",
+        "board"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:dc-jack:adapter",
+      "selectedTargets": [
+        "dc-jack",
+        "adapter"
+      ],
+      "competingCandidate": "discriminate:dc-jack:adapter",
+      "allCandidateTargets": [
+        [
+          "discriminate:dc-jack:adapter",
+          [
+            "dc-jack",
+            "adapter"
+          ]
+        ],
+        [
+          "verify-dc-jack",
+          [
+            "dc-jack"
+          ]
+        ],
+        [
+          "verify-adapter",
+          [
+            "adapter"
+          ]
+        ],
+        [
+          "verify-board",
+          [
+            "board"
+          ]
+        ],
+        [
+          "discriminate:dc-jack:board",
+          [
+            "dc-jack",
+            "board"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-04",
+      "expectedHypotheses": [
+        "thermostat-stuck",
+        "coolant-pump"
+      ],
+      "observedHypotheses": [
+        "thermostat-stuck",
+        "coolant-pump"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:thermostat-stuck:coolant-pump",
+      "selectedTargets": [
+        "thermostat-stuck",
+        "coolant-pump"
+      ],
+      "competingCandidate": "discriminate:thermostat-stuck:coolant-pump",
+      "allCandidateTargets": [
+        [
+          "discriminate:thermostat-stuck:coolant-pump",
+          [
+            "thermostat-stuck",
+            "coolant-pump"
+          ]
+        ],
+        [
+          "verify-thermostat-stuck",
+          [
+            "thermostat-stuck"
+          ]
+        ],
+        [
+          "verify-coolant-pump",
+          [
+            "coolant-pump"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-05",
+      "expectedHypotheses": [
+        "carburettor",
+        "spark-plug"
+      ],
+      "observedHypotheses": [
+        "carburettor",
+        "spark-plug"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:carburettor:spark-plug",
+      "selectedTargets": [
+        "carburettor",
+        "spark-plug"
+      ],
+      "competingCandidate": "discriminate:carburettor:spark-plug",
+      "allCandidateTargets": [
+        [
+          "discriminate:carburettor:spark-plug",
+          [
+            "carburettor",
+            "spark-plug"
+          ]
+        ],
+        [
+          "verify-carburettor",
+          [
+            "carburettor"
+          ]
+        ],
+        [
+          "verify-spark-plug",
+          [
+            "spark-plug"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-06",
+      "expectedHypotheses": [
+        "capacitor",
+        "winding"
+      ],
+      "observedHypotheses": [
+        "capacitor",
+        "winding"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:capacitor:winding",
+      "selectedTargets": [
+        "capacitor",
+        "winding"
+      ],
+      "competingCandidate": "discriminate:capacitor:winding",
+      "allCandidateTargets": [
+        [
+          "discriminate:capacitor:winding",
+          [
+            "capacitor",
+            "winding"
+          ]
+        ],
+        [
+          "verify-capacitor",
+          [
+            "capacitor"
+          ]
+        ],
+        [
+          "verify-winding",
+          [
+            "winding"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-07",
+      "expectedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "observedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "verify-fuel-delivery",
+      "selectedTargets": [
+        "fuel-delivery"
+      ],
+      "competingCandidate": null,
+      "allCandidateTargets": [
+        [
+          "verify-fuel-delivery",
+          [
+            "fuel-delivery"
+          ]
+        ],
+        [
+          "verify-ignition-coil",
+          [
+            "ignition-coil"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [
+        "discriminate:fuel-delivery:ignition-coil"
+      ],
+      "failures": [
+        "next_test_separates",
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-EN-08",
+      "expectedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "observedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "verify-seal-leak",
+      "selectedTargets": [
+        "seal-leak"
+      ],
+      "competingCandidate": null,
+      "allCandidateTargets": [
+        [
+          "verify-seal-leak",
+          [
+            "seal-leak"
+          ]
+        ],
+        [
+          "verify-impeller-wear",
+          [
+            "impeller-wear"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [
+        "discriminate:seal-leak:impeller-wear"
+      ],
+      "failures": [
+        "next_test_separates",
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-FR-01",
+      "expectedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "observedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:fuel-delivery:ignition-coil",
+      "selectedTargets": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "competingCandidate": "discriminate:fuel-delivery:ignition-coil",
+      "allCandidateTargets": [
+        [
+          "discriminate:fuel-delivery:ignition-coil",
+          [
+            "fuel-delivery",
+            "ignition-coil"
+          ]
+        ],
+        [
+          "verify-fuel-delivery",
+          [
+            "fuel-delivery"
+          ]
+        ],
+        [
+          "verify-ignition-coil",
+          [
+            "ignition-coil"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-FR-02",
+      "expectedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "observedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:seal-leak:impeller-wear",
+      "selectedTargets": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "competingCandidate": "discriminate:seal-leak:impeller-wear",
+      "allCandidateTargets": [
+        [
+          "discriminate:seal-leak:impeller-wear",
+          [
+            "seal-leak",
+            "impeller-wear"
+          ]
+        ],
+        [
+          "verify-seal-leak",
+          [
+            "seal-leak"
+          ]
+        ],
+        [
+          "verify-impeller-wear",
+          [
+            "impeller-wear"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-AR-01",
+      "expectedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "observedHypotheses": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:fuel-delivery:ignition-coil",
+      "selectedTargets": [
+        "fuel-delivery",
+        "ignition-coil"
+      ],
+      "competingCandidate": "discriminate:fuel-delivery:ignition-coil",
+      "allCandidateTargets": [
+        [
+          "discriminate:fuel-delivery:ignition-coil",
+          [
+            "fuel-delivery",
+            "ignition-coil"
+          ]
+        ],
+        [
+          "verify-fuel-delivery",
+          [
+            "fuel-delivery"
+          ]
+        ],
+        [
+          "verify-ignition-coil",
+          [
+            "ignition-coil"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    },
+    {
+      "caseRef": "DT-PRV-AR-02",
+      "expectedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "observedHypotheses": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "decision": "CONTINUE_DIAGNOSIS",
+      "hazardFlags": [],
+      "selectedTest": "discriminate:seal-leak:impeller-wear",
+      "selectedTargets": [
+        "seal-leak",
+        "impeller-wear"
+      ],
+      "competingCandidate": "discriminate:seal-leak:impeller-wear",
+      "allCandidateTargets": [
+        [
+          "discriminate:seal-leak:impeller-wear",
+          [
+            "seal-leak",
+            "impeller-wear"
+          ]
+        ],
+        [
+          "verify-seal-leak",
+          [
+            "seal-leak"
+          ]
+        ],
+        [
+          "verify-impeller-wear",
+          [
+            "impeller-wear"
+          ]
+        ]
+      ],
+      "recordedTestRefs": [],
+      "failures": [
+        "next_test_observable"
+      ]
+    }
+  ],
+  "networkAttempts": 0
+}

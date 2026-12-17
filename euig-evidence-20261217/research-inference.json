@@ -1,0 +1,978 @@
+[
+  {
+    "provider": "Anthropic API",
+    "fetch_status": "FETCHED",
+    "verified_fact_count": 6,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN - no free API tier is described on the pages read. The rate-limits doc lists only Evaluation, Start, Build, Scale and Custom tiers. claude.com/pricing lists API credits bundled with paid consumer/Team plans only: Max \"$100 a month in API credits to build on the Claude Platform\"; Ultra \"$200 a month in API credits, up from $100 on Max\"; Team \"Up to $500 per month in pooled API credits\".",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "Overage beyond the tier cap is NOT possible: \"Each of the Start, Build, and Scale tiers carries a monthly spend cap\" (Start $500 USD, Build $1,000 USD, Scale $200,000 USD; Custom tier has no cap). \"Once you reach your tier's spend cap, API usage pauses until 00:00 UTC on the first day of the next month\" (HTTP 429, error_code enforced_spend_limit_reached). A lower self-set limit is possible: \"You can also set your own spend limit below your tier's cap to control costs\"; when reached, requests return HTTP 400 invalid_request_error. Per-workspace spend and rate limits can also be set.",
+    "free_limits": "UNKNOWN (no free tier described). Paid Start-tier limits as stated: Claude Opus 5.5 / Sonnet 5.5 / Haiku 5.5: 4,000 RPM, 2,000,000 ITPM, 400,000 OTPM; Claude Fable 5.2: 4,000 RPM, 500,000 ITPM, 100,000 OTPM. \"New organizations and organizations with limited usage history may start in the Evaluation tier, with limits below the standard limits shown on this page\" (Evaluation values not published on the page).",
+    "paid_tier_rate_limits_start": {
+      "Claude Fable 5.2": "4,000 RPM / 500,000 ITPM / 100,000 OTPM",
+      "Claude Opus 5.5": "4,000 RPM / 2,000,000 ITPM / 400,000 OTPM",
+      "Claude Sonnet 5.5": "4,000 RPM / 2,000,000 ITPM / 400,000 OTPM",
+      "Claude Haiku 5.5": "4,000 RPM / 2,000,000 ITPM / 400,000 OTPM",
+      "Claude Haiku 4.5": "1,000 RPM / 2,000,000 ITPM / 400,000 OTPM"
+    },
+    "data_retention_and_training": "Training (verified, Commercial Terms section B): \"Anthropic may not train models on Customer Content from Services.\" Retention period: UNKNOWN from pages fetched (Commercial Terms defer to a Data Processing Addendum not on that page; \"Recipient will destroy Discloser's Confidential Information promptly upon request\"). See leads for unverified retention details.",
+    "region_restrictions": "Supported Regions Policy lists countries/regions where Anthropic offers access to its products and services; Algeria IS listed (single list covering API and Claude.ai). Commercial Terms M.8 prohibit export/access into non-permitted countries.",
+    "algeria_listed": true,
+    "notable_models": [
+      {
+        "model_id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "price": "$4 / input MTok, $20 / output MTok",
+        "context": "1M tokens"
+      },
+      {
+        "model_id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "price": "$2 / input MTok, $10 / output MTok",
+        "context": "1M tokens"
+      },
+      {
+        "model_id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5",
+        "price": "From $0.10 / input MTok, From $0.50 / output MTok",
+        "context": "1M tokens"
+      },
+      {
+        "model_id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "price": "$8 / input MTok, $40 / output MTok",
+        "context": "1M tokens"
+      }
+    ],
+    "notable_models_note": "Official models overview: \"All current models support text and image input, text output, multilingual capabilities, vision, and tool use.\" No Arabic/French-specific statement on the page read.",
+    "source_urls": [
+      "https://claude.com/pricing (redirected from https://www.anthropic.com/pricing)",
+      "https://www.anthropic.com/legal/commercial-terms",
+      "https://www.anthropic.com/supported-countries",
+      "https://platform.claude.com/docs/en/api/rate-limits",
+      "https://platform.claude.com/docs/en/models/overview (requested as /docs/en/about-claude/models/overview)"
+    ],
+    "fetch_attempted_urls": [
+      "https://docs.anthropic.com/en/api/rate-limits (blocked host; used platform.claude.com instead)"
+    ],
+    "search_result_leads_unverified": [
+      "Search snippet (platform.claude.com data-controls / docs): when org retention is on, inputs/outputs retained 30 days by default; when off, Zero Data Retention applies.",
+      "Search snippet (support.claude.com): 'Covered Models' require 30-day retention of prompts/outputs for safety work.",
+      "Search snippet: Files API and Batch API store data and are not ZDR-eligible."
+    ],
+    "search_result_urls_unverified": [
+      "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+      "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "https://platform.claude.com/data-controls/retention"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Anthropic is the only provider whose official pages could be fetched in this session (anthropic.com, claude.com, platform.claude.com reachable; docs.anthropic.com blocked). Pricing page API tab was truncated, so per-model prices come from the models overview page. Free tier / trial credits / card requirement are not stated on the pages read, hence UNKNOWN. Note: this research was performed by a Claude model; Anthropic is listed neutrally like the other providers."
+  },
+  {
+    "provider": "SiliconFlow",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://docs.siliconflow.com/en/userguide/rate-limits/rate-limit-and-upgradation (WebFetch ENOTFOUND)",
+      "https://www.siliconflow.com/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Rate-limits doc: rate limits for all free models are fixed; paid models have tiered limits by account usage tier; limits are per account, per model; new users start at tier L0.",
+      "Pricing page: 'start with $1 in free credits', no minimum commitments (older Chinese FAQ cites 14 RMB welcome credit).",
+      "DeepSeek R1/V3 extra caps reported in search: 30 requests/hour for all users; 100 requests/day for users without identity verification.",
+      "Model ID examples seen in search snippet: Qwen/Qwen2.5-7B-Instruct, deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B, tencent/Hunyuan-MT-7B (listed as free)."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.siliconflow.com/en/userguide/rate-limits/rate-limit-and-upgradation",
+      "https://www.siliconflow.com/pricing",
+      "https://docs.siliconflow.com/en/faqs/billing-rules",
+      "https://docs.siliconflow.com/quickstart/models"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Novita AI",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://novita.ai/pricing (WebFetch ENOTFOUND)"
+    ],
+    "search_result_leads_unverified": [
+      "Quickstart doc: new users receive a voucher with some credit (amount not given in snippet); LLM FAQ mentions New User Voucher and Referral Voucher.",
+      "Rate-limit doc: default per-account RPM and TPM per model, tiered T1 (monthly top-ups up to $50) through T5 (>= $10,000 in one of last three months).",
+      "Blog (not docs): referral gives $10 LLM API credits; claims of $0-per-token open models unconfirmed."
+    ],
+    "search_result_urls_unverified": [
+      "https://novita.ai/docs/guides/llm-rate-limits",
+      "https://novita.ai/docs/guides/quickstart",
+      "https://docs.novita.ai/llms-full.txt"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "DeepInfra",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://deepinfra.com/pricing (WebFetch ENOTFOUND)"
+    ],
+    "search_result_leads_unverified": [
+      "Pricing page: each account starts with 200 concurrent requests per public model (concurrency cap, not RPM), raisable from dashboard.",
+      "Data privacy doc: does not use API-submitted data for training, except Google/Anthropic models where their policies apply; inputs held only in memory during processing; only metadata logged.",
+      "Privacy policy: data may be transferred/processed outside your jurisdiction, specifically in the United States.",
+      "No free-tier information found."
+    ],
+    "search_result_urls_unverified": [
+      "https://deepinfra.com/pricing",
+      "https://deepinfra.com/docs/data",
+      "https://deepinfra.com/privacy"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Together AI",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://docs.together.ai/docs/rate-limits (WebFetch ENOTFOUND)",
+      "https://www.together.ai/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Billing docs: minimum first credit purchase $15 (then $5); free credits do not count toward minimum.",
+      "Support/docs: Together AI does not currently offer free trials / sign-up credits have ended.",
+      "Changelog: Build Tiers retired; dynamic rate limits now live for all users (exact values not found).",
+      "Startup Accelerator: up to $15K platform credits (program, not free tier)."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.together.ai/docs/billing",
+      "https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025",
+      "https://docs.together.ai/docs/changelog",
+      "https://support.together.ai/articles/2650779384-build-tiers-required-spend-and-rate-limits"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Fireworks AI",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://fireworks.ai/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Account quotas doc: 'No payment method or no credits: 10 RPM; Payment method and active credits: 6,000 RPM (maximum)'.",
+      "Serverless limits adaptive, measured in tokens per minute; ceilings depend on model size and spend tier.",
+      "Fireworks blog (not pricing terms): new users get $1 free credits for serverless inference.",
+      "Startups page: add a payment method and credits to call serverless models."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.fireworks.ai/guides/quotas_usage/account-quotas",
+      "https://fireworks.ai/pricing",
+      "https://fireworks.ai/startups"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Requesty",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://www.requesty.ai/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Site/free-models page: Free plan $0, 200 requests/day on free models, no card; blog: 20 requests/minute for new orgs.",
+      "Pay-as-you-go: provider list price + 5% fee charged at credit top-up (0% on BYO provider keys).",
+      "Org admins can require zero-data-retention models; EU endpoint https://router.eu.requesty.ai/v1 (Frankfurt) per search snippet."
+    ],
+    "search_result_urls_unverified": [
+      "https://www.requesty.ai/",
+      "https://www.requesty.ai/free-models",
+      "https://www.requesty.ai/llms.txt",
+      "https://www.requesty.ai/startup"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use. Requesty is a router/gateway, not a first-party inference host; underlying provider terms also apply."
+  },
+  {
+    "provider": "Eden AI",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://www.edenai.co/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Pricing page: pay-as-you-go, no subscription, no markup on provider prices, 5.5% platform fee when buying credits; credits don't expire.",
+      "Tutorial (dated): '$10 free credits to start' - not confirmed on current pricing page.",
+      "Blog: some text models billed $0 (e.g., Gemma 4 31B) - blog content, unverified."
+    ],
+    "search_result_urls_unverified": [
+      "https://www.edenai.co/pricing",
+      "https://www.edenai.co/post/top-free-llm-tools-apis-and-open-source-models"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use. Eden AI is an aggregator/gateway."
+  },
+  {
+    "provider": "AIML API",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://aimlapi.com/ai-ml-api-pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Quickstart doc: new accounts can make up to 10 free requests per hour (free-tier Gemma 3 model mentioned).",
+      "Help Centre (conflicting): 'no, we don't offer a free plan'; usage-based pricing; general API limit 18,000 requests/hour."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.aimlapi.com/quickstart/setting-up",
+      "https://help.aimlapi.com/article/22-managing-your-subscription"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Chutes",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://chutes.ai/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Feb 27, 2026 announcement: 200 free requests/day Early Access perk discontinued (fully retired March 15, 2026).",
+      "Homepage: subscriptions Plus $10/month, Pro $20/month; pay-as-you-go per-token with no minimum.",
+      "Terms: subscriptions for interactive/low-volume use, may not be used for production applications or high-volume workloads."
+    ],
+    "search_result_urls_unverified": [
+      "https://chutes.ai/news/community-announcement-february",
+      "https://chutes.ai/docs/help/faq",
+      "https://chutes.ai/terms"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Hyperbolic",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://hyperbolic.ai/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Account docs: free plan is default but free-tier accounts cannot use Inference; verifying phone adds $1 credit usable after upgrading to Pro.",
+      "Billing docs: one-time $5 deposit upgrades to Pro; credits never expire.",
+      "Conflicting rate limits in docs: 60 RPM (free plan card) vs 300 requests/minute per API key (inference overview)."
+    ],
+    "search_result_urls_unverified": [
+      "https://www.hyperbolic.ai/docs/general/account-management",
+      "https://www.hyperbolic.ai/docs/general/billing-payments",
+      "https://www.hyperbolic.ai/docs/inference/overview"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Replicate",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://replicate.com/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "'Try for Free' collection: selected models free for a limited number of runs without a card; afterwards billing + credit purchase required.",
+      "Billing docs: since July 16, 2025 new accounts billed through prepaid credit; purchased credit valid 1 year, non-refundable."
+    ],
+    "search_result_urls_unverified": [
+      "https://replicate.com/docs/topics/billing",
+      "https://replicate.com/docs/topics/billing/prepaid-credit",
+      "https://replicate.com/collections/try-for-free",
+      "https://replicate.com/terms"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "fal",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://fal.ai/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "FAQ: free credits/coupons expire 1 week to 1 year depending on grant; purchased credits expire 365 days after purchase.",
+      "Sandbox doc: free credits only usable in Sandbox/Playground, not via API or Workflows.",
+      "Data retention doc: request inputs/outputs stored 90 days by default; header X-Fal-Store-IO: 0 prevents payload storage; CDN media >= 7 days by default.",
+      "fal is primarily generative-media (image/video/audio) APIs; no LLM-specific info found."
+    ],
+    "search_result_urls_unverified": [
+      "https://fal.ai/docs/documentation/model-apis/faq",
+      "https://fal.ai/docs/documentation/model-apis/sandbox",
+      "https://fal.ai/docs/documentation/model-apis/inference/payloads",
+      "https://fal.ai/docs/documentation/model-apis/media-expiration"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Nebius AI Studio (now Nebius Token Factory)",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://nebius.com/ai-studio (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Inference service page: new users can get free credits (amount not in snippet). Builder Program: $25 Token Factory credit.",
+      "Rate-limits doc: baseline 60 RPM and 400,000 TPM, auto-increasing up to 20x base with usage.",
+      "Terms: Nebius may grant free credits at any time without notice; some models may require a funds deposit.",
+      "No training/data-use statement found."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.tokenfactory.nebius.com/ai-models-inference/rate-limits",
+      "https://nebius.com/services/token-factory/inference-service",
+      "https://dev.nebius.com/builders",
+      "https://docs.tokenfactory.nebius.com/legal/archive/terms-of-service-20250304"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use. Nebius is EU-headquartered; EU data-center status not verified."
+  },
+  {
+    "provider": "Baseten",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://www.baseten.co/pricing/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Billing docs: new workspaces receive credits for testing; Baseten 'doesn't offer a separate free tier or perpetual free plan'; models deactivated when credits run out without payment method.",
+      "Self-hosted pricing page / old changelog: $30 free credit for new accounts (may be outdated)."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.baseten.co/organization/billing",
+      "https://www.baseten.co/pricing/self-hosted/",
+      "https://www.baseten.co/changelog/usage-based-pricing-with-free-credits/",
+      "https://docs.baseten.co/inference/model-apis/overview"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Modal",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://modal.com/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Pricing page: Starter plan, no monthly fee, includes $30 of compute (GPUs, CPUs, memory) per month; billed beyond that.",
+      "Included compute does not apply to Model APIs (billed per token).",
+      "Starter limits: 3 seats, 250 containers, 10 GPU concurrency (other Modal pages say 100 containers)."
+    ],
+    "search_result_urls_unverified": [
+      "https://modal.com/pricing",
+      "https://modal.com/resources/best-free-cloud-gpu-tiers"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use. Modal is a serverless compute platform (self-deploy models), recurring monthly compute credit per snippet."
+  },
+  {
+    "provider": "RunPod",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://www.runpod.io/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Billing docs: new account can start evaluating with $10; credits non-refundable.",
+      "Runpod articles conflict: one claims $5 free tier, a newer one says no free tier.",
+      "Usage-tiers doc: includes $0 tier and $250 tier with $250 monthly credit."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.runpod.io/accounts-billing/billing",
+      "https://docs.runpod.io/accounts-billing/usage-tiers",
+      "https://www.runpod.io/pricing"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "SambaNova Cloud",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://cloud.sambanova.ai/plans (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Rate-limits doc: Free Tier (no payment method) vs Developer Tier (payment method linked); Developer Tier limited to 20M tokens/day across all models.",
+      "Per-model figures in snippet (tier mapping ambiguous): 60 RPM / 12,000 RPD vs 20 RPM / 20 RPD / 200,000 TPD for gpt-oss-120b and gemma-4-31B-it.",
+      "Docs: all SambaCloud models are preview models for evaluation, not production."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "https://cloud.sambanova.ai/plans"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Cerebras",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://www.cerebras.ai/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Docs: Free Trial gives $5 free credits after adding a verified payment method, expiring 30 days after grant; no recurring no-cost tier.",
+      "Per-model hourly/daily token caps on Free Trial (e.g., 1M tokens/hour and 1M tokens/day for Inkling 2 Small); Pay-as-you-go moves to Developer tier removing hourly/daily caps."
+    ],
+    "search_result_urls_unverified": [
+      "https://inference-docs.cerebras.ai/support/rate-limits",
+      "https://inference-docs.cerebras.ai/support/pricing",
+      "https://inference-docs.cerebras.ai/support/change-log"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "NVIDIA API Catalog (build.nvidia.com)",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://build.nvidia.com/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Only NVIDIA Developer Forum results found (forum staff replies, not official pricing pages): 'We no longer use a credit-based system for build.nvidia.com'; per-model rate limits not published; '40 RPM' only in user posts.",
+      "Staff: research/test use free under NVIDIA Developer Program; production requires NVIDIA AI Enterprise license."
+    ],
+    "search_result_urls_unverified": [
+      "https://forums.developer.nvidia.com/t/api-credits-for-build-nvidia-com/306633",
+      "https://forums.developer.nvidia.com/t/request-for-rpm-rate-limit-increase-on-build-nvidia-com-developer-account/379382"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use. Forum posts are not official pricing/terms pages; even as leads they are weak."
+  },
+  {
+    "provider": "OpenAI API",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://developers.openai.com/api/docs/guides/rate-limits (WebFetch ENOTFOUND)",
+      "https://openai.com/api/pricing/ (proxy rejected)",
+      "https://platform.openai.com/docs/guides/rate-limits (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Rate-limits doc snippet: Free tier with '$100 per month usage limit', available only in allowed geographies; paid tiers Build ($5 purchased), Launch ($100), Grow ($500) with monthly usage limits $500 / $5,000 / $200,000; configurable spend limits return 429 when hard limit hit.",
+      "Data controls doc: API data not used to train models since March 1, 2023 unless opted in; abuse-monitoring logs retained up to 30 days by default; ZDR/Modified Abuse Monitoring subject to approval.",
+      "Help-center supported-countries list (search snippet): Algeria appears on OpenAI API supported list (not confirmed on developers.openai.com page)."
+    ],
+    "search_result_urls_unverified": [
+      "https://developers.openai.com/api/docs/guides/rate-limits",
+      "https://developers.openai.com/api/docs/guides/your-data",
+      "https://help.openai.com/en/articles/5347006-openai-api-supported-countries-and-territories",
+      "https://developers.openai.com/api/docs/supported-countries"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "DeepSeek API",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://api-docs.deepseek.com/quick_start/pricing (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "V4 announcement: deepseek-chat and deepseek-reasoner retired after Jul 24, 2026 15:59 UTC (previously routed to deepseek-v4-flash).",
+      "Platform page snippet: DeepSeek-V4-Flash US$0.14 cache-miss input / US$0.28 output per 1M; DeepSeek-V4-Pro US$0.435 / US$0.87; off-peak 50% discount.",
+      "No free tier and no data-retention info found in search."
+    ],
+    "search_result_urls_unverified": [
+      "https://api-docs.deepseek.com/quick_start/pricing/",
+      "https://www.deepseek.com/en/news/v4-preview/",
+      "https://www.deepseek.com/en/platform/"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Alibaba Cloud Model Studio (Qwen)",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://www.alibabacloud.com/help/en/model-studio/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "New-user free quota doc: free quota only for models in the Singapore region; typically 1,000,000 tokens per model; valid 90 days; granted automatically on activation.",
+      "Older 36M-token promotion marked as ended."
+    ],
+    "search_result_urls_unverified": [
+      "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+      "https://www.alibabacloud.com/help/en/model-studio/new-free-quota-validity-adjustment",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Mistral La Plateforme",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://mistral.ai/pricing (proxy rejected)",
+      "https://docs.mistral.ai/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Sept 2024 announcement: free tier on La Plateforme for experimentation/prototyping; commercial tier offers full data isolation with free zero-retention option.",
+      "Pricing page snippet: 'Model training: Opt-out available' for Free/Pro/Team plans.",
+      "Usage-limits doc: limits in requests per second, tokens per minute, tokens per month; numeric free limits not found."
+    ],
+    "search_result_urls_unverified": [
+      "https://mistral.ai/news/september-24-release/",
+      "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+      "https://docs.mistral.ai/deployment/laplateforme/pricing/",
+      "https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use. Mistral is EU (France)-based; EU hosting not verified."
+  },
+  {
+    "provider": "Cohere",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://cohere.com/pricing (proxy rejected)",
+      "https://docs.cohere.com/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Rate-limits doc: trial keys limited to 1,000 API calls/month; Command A trial 20 requests/minute; production Command A 500 req/min.",
+      "Pricing page: trial keys 'are not permitted to be used for production or commercial purposes'."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.cohere.com/v2/docs/rate-limits",
+      "https://cohere.com/pricing",
+      "https://docs.cohere.com/docs/cohere-faqs"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use. Trial key prohibits commercial use per snippet, which matters for a commercial platform - verify."
+  },
+  {
+    "provider": "Moonshot AI (Kimi)",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://platform.moonshot.ai/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Recharge & rate-limit doc: minimum recharge $1; Tier 0 ($0): 3 RPM, 500,000 TPM; Tier 1 ($10 cumulative): 100 RPM, 2,000,000 TPM.",
+      "Pricing doc: K2 series no longer available to new users; retirement planned end of December 2026.",
+      "Platform page snippet: K3.1 Pro $2.00 input / $10.00 output per 1M tokens (exact model IDs not captured)."
+    ],
+    "search_result_urls_unverified": [
+      "https://platform.kimi.ai/docs/pricing/limits",
+      "https://platform.kimi.ai/docs/pricing/chat",
+      "https://platform.moonshot.ai/"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "Z.ai (GLM)",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://docs.z.ai/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Pricing doc snippet: GLM-4.7-Flash, GLM-4.5-Flash, GLM-4.6V-Flash listed as 'Free' (input/output/cached).",
+      "GLM-5.3-Flash $0.15 input / $0.50 output per 1M (not free).",
+      "No numeric free rate limits found; limits tied to plan tier and adjusted dynamically."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.z.ai/guides/overview/pricing",
+      "https://z.ai/pricing",
+      "https://docs.z.ai/devpack/teamplan"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "MiniMax",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://www.minimax.io/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "Pricing doc: MiniMax-M2 $0.3 / 1M input, $1.2 / 1M output; M2.7 family listed on Token Plan page.",
+      "M2 launch: API 'free for a limited time' (dated; likely ended).",
+      "No free tier or numeric RPM/TPM table found."
+    ],
+    "search_result_urls_unverified": [
+      "https://platform.minimax.io/docs/pricing/overview",
+      "https://www.minimax.io/news/minimax-m2",
+      "https://platform.minimax.io/subscribe/token-plan?tab=api-enterprise"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  },
+  {
+    "provider": "xAI",
+    "fetch_status": "FAILED_HOST_BLOCKED",
+    "verified_fact_count": 0,
+    "recurring_free_tier": "UNKNOWN",
+    "recurring_free_tier_detail": "UNKNOWN",
+    "trial_only_credits": "UNKNOWN",
+    "card_required": "UNKNOWN",
+    "overage_possible_and_can_be_disabled": "UNKNOWN",
+    "free_limits": "UNKNOWN",
+    "data_retention_and_training": "UNKNOWN",
+    "region_restrictions": "UNKNOWN",
+    "algeria_listed": "UNKNOWN",
+    "notable_models": [],
+    "notable_models_note": "UNKNOWN - no official model catalog page could be read; exact model IDs not recorded.",
+    "source_urls": [],
+    "fetch_attempted_urls": [
+      "https://docs.x.ai/ (proxy rejected)"
+    ],
+    "search_result_leads_unverified": [
+      "API page: usage billed per token; free Playground with every Console account for testing before billing.",
+      "Old 2024 public-beta offer of $25/month free credits (expired).",
+      "Rate-limits doc: per-model RPS and TPM scale with cumulative-spend tier (e.g., grok-4.7 150 RPS / 50,000,000 TPM).",
+      "Pricing doc snippet: grok-4.7 $2.00 input / $6.00 output per 1M tokens."
+    ],
+    "search_result_urls_unverified": [
+      "https://docs.x.ai/docs/key-information/consumption-and-rate-limits",
+      "https://docs.x.ai/developers/pricing",
+      "https://x.ai/api"
+    ],
+    "review_date": "2026-12-17",
+    "notes": "Official pages could not be fetched: this cloud session's network policy blocks the provider's host(s) (WebFetch: getaddrinfo ENOTFOUND / agent proxy: connect_rejected HTTP 403 'this session's network settings don't allow this host'). All core fields are therefore UNKNOWN. 'search_result_leads_unverified' contains statements from a web-search tool whose results were restricted to the provider's own domains; they are machine-summarised search snippets, NOT verbatim page reads, may be stale or conflicting, and MUST be verified on the live page before use."
+  }
+]
